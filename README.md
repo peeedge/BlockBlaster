@@ -2,6 +2,8 @@
 
 A Block Blast–style block puzzle game built with React and Vite. It is designed mobile-first and also works with a mouse on desktop.
 
+Play online at <https://peeedge.github.io/BlockBlaster/>.
+
 ## How to play
 
 - Drag one of the three pieces from the tray onto the 8×8 board.
@@ -58,6 +60,20 @@ npm run build     # production build into dist/
 npm run preview   # serve the production build on http://localhost:4173
 ```
 
+## Deploying to GitHub Pages
+
+The workflow in `.github/workflows/deploy-pages.yml` tests, builds, and deploys
+the game whenever `main` is pushed.
+
+1. Push this repository to `https://github.com/peeedge/BlockBlaster`.
+2. In the GitHub repository, open **Settings → Pages**.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+4. Open the **Actions** tab and wait for **Deploy to GitHub Pages** to finish.
+
+The deployed game will be available at
+<https://peeedge.github.io/BlockBlaster/>. Future pushes to `main` redeploy it
+automatically.
+
 ## Playing on your phone
 
 The dev server listens on your local network. After starting it, look in `blockblaster.log` (or the `npm run dev` output) for the **Network** URL, e.g. `http://192.168.1.20:5173`, and open it on a phone connected to the same Wi-Fi. On touch screens the dragged piece is lifted above your finger so you can see where it will land. Windows Firewall may ask you to allow Node.js the first time.
@@ -74,6 +90,7 @@ The dev server listens on your local network. After starting it, look in `blockb
 index.html              App shell (mobile viewport settings)
 start.bat / stop.bat    Windows bootstrap scripts
 vite.config.js          Dev server config (port 5173, LAN access)
+.github/workflows/      GitHub Pages deployment workflow
 src/
   main.jsx              React entry point
   App.jsx               Game screen, drag-and-drop, effects, game-over modal
