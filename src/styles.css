@@ -32,7 +32,7 @@ body,
 }
 
 body {
-  background: radial-gradient(120% 80% at 50% 0%, #4560c9 0%, #2b3a8c 45%, #1a2263 100%);
+  background: radial-gradient(120% 80% at 50% 0%, #4560c9 0%, #057fb4 45%, #09b0df 100%);
   user-select: none;
   -webkit-user-select: none;
   touch-action: none;
@@ -288,7 +288,7 @@ button {
   font-size: 34px;
   font-weight: 900;
   text-shadow: 0 3px 0 rgba(0, 0, 0, 0.4);
-  background: rgba(10, 14, 40, 0.35);
+  background: rgba(18, 180, 225, 0.35);
   border-radius: 14px;
   animation: fade-in 0.3s ease-out;
 }
